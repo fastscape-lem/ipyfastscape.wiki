@@ -8,8 +8,7 @@
 - Show sea level
 - Realistic mode (e.g., terrain texture and skydome ipygany components, `ipygany.Water` effect for nice rendering, etc.)
 - Improve animation smoothness over slow networks (early loading all steps data)
-- Visualizing large data (see, e.g., [pymartini](https://github.com/kylebarron/pymartini) or [pydelatin](https://github.com/kylebarron/pydelatin) for efficient remeshing)
-- Complex surface and sky texturing (not very scientific but looking nice!) 
+- Visualizing large data (see, e.g., [pymartini](https://github.com/kylebarron/pymartini) or [pydelatin](https://github.com/kylebarron/pydelatin) for efficient remeshing) 
 - ...
 
 Requires upstream contributions to `ipygany`.
